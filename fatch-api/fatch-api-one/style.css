@@ -1,0 +1,52 @@
+
+
+.fetch-api-area {
+    width: 500px;
+    height: auto;
+    margin: 0 auto;
+}
+.fetch-api-card {
+    border: 1px solid #dfdfdf;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+.fetch-api-title {
+    padding: 0;
+    margin: 0;
+    margin-bottom: 10px;
+}
+.fetch-api-img {
+    width: 100%;
+    height: auto;
+}
+.fetch-api-button {
+    color: white;
+    background-color: black;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 3px;
+    padding: 5px 20px;
+
+}
+
+/* fetch-api-detaisl */
+.fetch-api-detaisl {
+    width: 1100px;
+    height: auto;
+    margin: 0 auto;
+    h2 {
+        font-size: 35px;
+    }
+    p {
+        font-size: 20px;
+    }
+    a {
+        color: white;
+        background-color: black;
+        font-weight: 600;
+        text-decoration: none;
+        border-radius: 3px;
+        padding: 5px 20px;
+    }
+}
